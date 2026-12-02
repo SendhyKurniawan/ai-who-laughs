@@ -37,3 +37,7 @@ The DeepFace model weights download automatically on first run.
 - `check_gpu.py`: shows whether TensorFlow can see your GPU
 - `diagnose_face_detection.py`: tests face detection on its own
 - More fixes are in [TROUBLESHOOTING.md](TROUBLESHOOTING.md)
+
+## License
+
+[MIT](LICENSE)
