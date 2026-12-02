@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+# local media, session output and debug logs
+images/
+audio/
+output/
+*.csv
+debug_output.txt

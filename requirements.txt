@@ -1,0 +1,23 @@
+# Deteksi Emosi Realtime - DeepFace GUI
+# Requirements file with proven compatible versions
+
+# Core ML Libraries
+deepface>=0.0.79
+tensorflow==2.19.1
+tf-keras==2.19.0
+keras==3.12.0
+
+# Image Processing
+opencv-python>=4.8.0
+pillow>=10.0.0
+mediapipe>=0.10.0
+
+# Data Processing
+numpy==1.26.4
+protobuf==4.25.8
+
+# Type Hints
+typing-extensions==4.5.0
+
+# Additional Dependencies
+h5py>=3.11.0
